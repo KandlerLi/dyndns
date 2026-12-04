@@ -26,6 +26,7 @@ subdomains = [
   "minecraft",
   "nextcloud",
   "stalwart",
+  "tasks",
   "vault",
   "vpn",
 ]
