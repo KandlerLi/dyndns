@@ -144,7 +144,7 @@ resource "aws_route53_record" "subdomain" {
   zone_id = var.route53_zone_id
   name    = "${each.value}.${var.domain_name}"
   type    = "CNAME"
-  ttl     = var.record_ttl
+  ttl     = 3600 # Only the apex A record changes with the home IP.
   records = ["${var.domain_name}."]
 }
 

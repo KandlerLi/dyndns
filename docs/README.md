@@ -220,6 +220,11 @@ subdomains = ["*"]
 Specific records take precedence over the wildcard in DNS. Avoid configuring a
 CNAME where another record with the same name already exists.
 
+The CNAMEs have a TTL of one hour, because they always point to the apex and
+Route53 bills per query. Only the apex A record needs the short `record_ttl`,
+so a new home IP still takes effect quickly. Removing or repointing a
+subdomain can take up to an hour to reach every resolver.
+
 ## Local Validation
 
 The Lambda unit tests use only the Python standard library:
