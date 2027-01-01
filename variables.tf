@@ -38,7 +38,7 @@ variable "subdomains" {
 }
 
 variable "record_ttl" {
-  description = "TTL in seconds for the dynamic A record and subdomain CNAME records"
+  description = "TTL in seconds for the dynamic A record"
   type        = number
 
   validation {
